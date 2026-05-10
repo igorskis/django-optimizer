@@ -1,4 +1,22 @@
-django_optimizer.egg-info/
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Virtual environment
 .venv/
+venv/
 uv.lock
+
+# Python cache
 __pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
