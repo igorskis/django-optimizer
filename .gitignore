@@ -1,3 +1,4 @@
 django_optimizer.egg-info/
 .venv/
 uv.lock
+__pycache__/
